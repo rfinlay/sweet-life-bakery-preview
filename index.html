@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --mint:#dff3ec; --pink:#f26b8a; --pink-d:#d14a6a; --choc:#4a2c2a; --choc-d:#36201e;
+    --mint:#dff3ec; --pink:#f26b8a; --pink-d:#b02c4b; --choc:#4a2c2a; --choc-d:#36201e;
     --cream:#fff8f0; --paper:#ffffff; --muted:#75605d; --line:#f1dfd8; --sprinkle:#ffd166; --sky:#7cc6d6;
   }
   *{box-sizing:border-box}
@@ -30,9 +30,11 @@
 
   .topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0}
   .brand{font-family:"Baloo 2",cursive;font-weight:800;font-size:21px;color:var(--pink-d);text-decoration:none}
-  .lang{display:inline-flex;border:2px solid var(--pink);border-radius:30px;overflow:hidden;background:var(--paper)}
+  .lang{display:inline-flex;border:2px solid var(--pink);border-radius:30px;background:var(--paper)}
+  .lang button{border-radius:30px}
+  .lang button:focus-visible{outline-offset:-3px}
   .lang button{border:0;background:transparent;font:inherit;font-weight:800;font-size:13px;letter-spacing:1px;padding:7px 14px;cursor:pointer;color:var(--pink-d)}
-  .lang button[aria-pressed="true"]{background:var(--pink);color:#fff}
+  .lang button[aria-pressed="true"]{background:var(--pink-d);color:#fff}
 
   .hero{position:relative;overflow:hidden;padding:36px 0 54px;text-align:center;
     background:
@@ -59,8 +61,8 @@
   .lede{font-size:clamp(17px,2.6vw,21px);color:var(--muted);max-width:560px;margin:0 auto 22px}
   .cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
   .btn{display:inline-block;font-weight:800;padding:15px 28px;border-radius:40px;text-decoration:none;font-size:16px;border:2px solid transparent}
-  .btn.primary{background:var(--pink);color:#fff;box-shadow:0 6px 0 var(--pink-d)}
-  .btn.primary:hover{background:var(--pink-d);box-shadow:0 4px 0 var(--pink-d)}
+  .btn.primary{background:var(--pink-d);color:#fff;box-shadow:0 6px 0 #7f1f36}
+  .btn.primary:hover{background:#9a2541;box-shadow:0 4px 0 #7f1f36}
   .btn.ghost{background:var(--paper);color:var(--choc);border-color:var(--choc)}
   .btn.ghost:hover{background:#fbeee9}
   .pill{display:inline-block;background:var(--choc);color:#fff;border-radius:30px;padding:6px 14px;font-size:13px;font-weight:800;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px}
